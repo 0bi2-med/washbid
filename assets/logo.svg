@@ -1,0 +1,17 @@
+<svg width="760" height="180" viewBox="0 0 760 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(8,8) scale(.64)">
+    <defs><linearGradient id="g" x1="52" y1="42" x2="197" y2="205" gradientUnits="userSpaceOnUse"><stop stop-color="#7BE35B"/><stop offset="1" stop-color="#22C55E"/></linearGradient></defs>
+    <path d="M42 113L128 42L214 113" stroke="url(#g)" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M77 103V166C77 181.464 89.536 194 105 194H151C166.464 194 179 181.464 179 166V103" stroke="#0B1726" stroke-width="20" stroke-linecap="round"/>
+    <path d="M42 205L117 137" stroke="#0B1726" stroke-width="22" stroke-linecap="round"/>
+    <path d="M111 143L126 158" stroke="#22C55E" stroke-width="16" stroke-linecap="round"/>
+    <path d="M126 136L144 118" stroke="#0B1726" stroke-width="16" stroke-linecap="round"/>
+    <path d="M153 110L180 83" stroke="#0B1726" stroke-width="14" stroke-linecap="round"/>
+    <path d="M185 78L211 67" stroke="#0EA5E9" stroke-width="12" stroke-linecap="round"/>
+    <path d="M188 91L218 93" stroke="#0EA5E9" stroke-width="10" stroke-linecap="round"/>
+    <path d="M175 68L187 42" stroke="#0EA5E9" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <text x="178" y="88" font-family="Arial, sans-serif" font-size="70" font-weight="800" fill="#22C55E">Wash</text>
+  <text x="353" y="88" font-family="Arial, sans-serif" font-size="70" font-weight="800" fill="#0B1726">Bid</text>
+  <text x="182" y="132" font-family="Arial, sans-serif" font-size="26" font-weight="600" fill="#475467">Pressure-washing quotes</text>
+</svg>

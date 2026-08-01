@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://0bi2-med.github.io/washbid/sitemap.xml
